@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cpa-landing",
+  "compatibility_date": "2026-08-30",
+
+  // Site estático: `next build` com `output: 'export'` gera a pasta `out/`,
+  // servida diretamente pelos static assets do Workers. Não há Worker script
+  // (nenhum `main`), então não existe custo de invocação por request.
+  "assets": {
+    "directory": "./out",
+    // O export do Next gera `404.html` para a rota não encontrada.
+    "not_found_handling": "404-page"
+  }
+}
