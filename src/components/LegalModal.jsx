@@ -132,7 +132,7 @@ export default function LegalModal() {
               <p>Nosso site pode utilizar cookies essenciais para melhorar o desempenho da página e entender, de forma anônima, estatísticas de acesso. Você pode ajustar as configurações do seu navegador para recusar cookies, se preferir.</p>
 
               <h4 className="font-bold text-gray-900 text-base mt-6 mb-2">6. Seus Direitos</h4>
-              <p>Você tem o direito de solicitar o acesso, correção, atualização ou exclusão dos seus dados pessoais da nossa base. Para isso, entre em contato através do e-mail <strong>contato@cpa-agro.com.br</strong>.</p>
+              <p>Você tem o direito de solicitar o acesso, correção, atualização ou exclusão dos seus dados pessoais da nossa base. Para isso, entre em contato através do e-mail <strong>contato@cpaagro.com.br</strong>.</p>
             </>
           )}
         </div>

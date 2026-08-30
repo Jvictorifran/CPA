@@ -22,7 +22,7 @@ export const metadata = {
     title: "CPA — Consultoria e Planejamento em Agronegócio",
     description:
       "Desde 2007 desenvolvendo as melhores soluções para custeio agrícola e aumento da produtividade do seu plantio.",
-    url: "https://cpa-agro.com.br",
+    url: "https://cpaagro.com.br",
     siteName: "CPA Agronegócio",
     locale: "pt_BR",
     type: "website",

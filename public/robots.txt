@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cpa-agro.com.br/sitemap.xml
+Sitemap: https://cpaagro.com.br/sitemap.xml

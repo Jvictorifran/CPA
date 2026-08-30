@@ -120,7 +120,7 @@ export default function ContactModal() {
 
           {/* E-mail */}
           <a
-            href="mailto:contato@cpa-agro.com.br"
+            href="mailto:contato@cpaagro.com.br"
             className="flex items-center gap-4 p-4 rounded-xl border border-gray-200 hover:border-blue-500 hover:bg-blue-50 transition-all group"
           >
             <div className="flex h-12 w-12 items-center justify-center rounded-full bg-blue-100 text-blue-600 group-hover:bg-blue-500 group-hover:text-white transition-colors">
@@ -130,7 +130,7 @@ export default function ContactModal() {
             </div>
             <div>
               <span className="block font-semibold text-gray-900 group-hover:text-blue-700 transition-colors">E-mail</span>
-              <span className="block text-sm text-gray-500">contato@cpa-agro.com.br</span>
+              <span className="block text-sm text-gray-500">contato@cpaagro.com.br</span>
             </div>
           </a>
         </div>
